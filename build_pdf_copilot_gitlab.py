@@ -444,6 +444,14 @@ def generar_html():
         <li><strong>Equivalencia con Google Antigravity IDE:</strong> Sí, <strong>Antigravity IDE está construido exactamente sobre el mismo motor de código abierto de Microsoft VS Code (Code-OSS)</strong>. Google tomó la base de VS Code y le integró los modelos de Gemini DeepMind. Por tanto, los atajos de teclado, el árbol de archivos lateral, la terminal integrada y la estructura de configuración <code>settings.json</code> son 100% idénticos entre ambos entornos. Lo que aprendes en uno funciona directamente en el otro.</li>
     </ul>
 
+    <div class="warning-box">
+        <div class="title">⚠️ Distinción Clave de Productos y Licencias: GitHub Copilot (VS Code) vs. Microsoft Copilot Notebook (Web)</div>
+        <ul>
+            <li><strong>GitHub Copilot en VS Code (el de esta guía):</strong> Es la herramienta de ingeniería, documentación y gobernanza sobre carpeta local (<code>.vscode/settings.json</code>, <code>.github/copilot-instructions.md</code>, <code>.github/prompts/</code>, scripts y GitLab). Requiere licencia de <strong>GitHub Copilot</strong>.</li>
+            <li><strong>Microsoft Copilot Notebook (<code>copilot.microsoft.com</code>):</strong> Es un lienzo web dividido en dos paneles (hasta 18.000 caracteres pegados a mano) orientado a redactar textos rápidos y exportarlos en 1 clic a Word, OneNote u Outlook. <strong>No lee carpetas locales, no ejecuta scripts ni conecta con GitLab</strong>, y sus funciones corporativas (escudo verde de protección comercial y compartición en Microsoft 365) dependen de la licencia de <strong>Microsoft 365 Copilot</strong>. Puede convivir como apoyo de redacción en Office, pero nunca sustituye al entorno VS Code + GitLab.</li>
+        </ul>
+    </div>
+
     <h2 id="f0-2">0.2 Ajustes Globales vs. Locales: La Garantía de que tu Puesto de Trabajo NO se Desconfigura</h2>
     <p>En el ordenador Windows que te ha facilitado la empresa, el departamento de Sistemas/IT ya tiene configuradas directivas corporativas. Es fundamental tener la certeza absoluta de que seguir esta guía <strong>no romperá tu configuración diaria ni te impedirá trabajar en tus tareas habituales</strong>.</p>
     <p>VS Code gestiona su configuración en dos niveles estrictamente separados:</p>
