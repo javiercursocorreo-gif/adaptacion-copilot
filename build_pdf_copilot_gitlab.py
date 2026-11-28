@@ -445,9 +445,9 @@ def generar_html():
     </ul>
 
     <div class="warning-box">
-        <div class="title">⚠️ Distinción Clave de Productos y Licencias: GitHub Copilot (VS Code) vs. Microsoft Copilot Notebook (Web)</div>
+        <div class="title">⚠️ Distinción Clave de Productos y Licencias: Copilot (VS Code) vs. Microsoft Copilot Notebook (Web)</div>
         <ul>
-            <li><strong>GitHub Copilot en VS Code (el de esta guía):</strong> Es la herramienta de ingeniería, documentación y gobernanza sobre carpeta local (<code>.vscode/settings.json</code>, <code>.github/copilot-instructions.md</code>, <code>.github/prompts/</code>, scripts y GitLab). Requiere licencia de <strong>GitHub Copilot</strong>.</li>
+            <li><strong>Copilot en VS Code (el de esta guía):</strong> Es la herramienta de ingeniería, documentación y gobernanza sobre carpeta local (<code>.vscode/settings.json</code>, <code>.github/copilot-instructions.md</code>, <code>.github/prompts/</code>, scripts y GitLab).</li>
             <li><strong>Microsoft Copilot Notebook (<code>copilot.microsoft.com</code>):</strong> Es un lienzo web dividido en dos paneles (hasta 18.000 caracteres pegados a mano) orientado a redactar textos rápidos y exportarlos en 1 clic a Word, OneNote u Outlook. <strong>No lee carpetas locales, no ejecuta scripts ni conecta con GitLab</strong>, y sus funciones corporativas (escudo verde de protección comercial y compartición en Microsoft 365) dependen de la licencia de <strong>Microsoft 365 Copilot</strong>. Puede convivir como apoyo de redacción en Office, pero nunca sustituye al entorno VS Code + GitLab.</li>
         </ul>
     </div>
@@ -984,7 +984,7 @@ def compilar_pdf_reportlab():
     # FASE 0: EL ENTORNO DE CONSULTORÍA
     story.append(Paragraph("FASE 0: EL ENTORNO DE CONSULTORÍA (RELACIÓN COPILOT - VS CODE Y SEGURIDAD)", phase_style))
     story.append(Paragraph("0.1 ¿Por qué hablamos de VS Code? La Relación entre Copilot y el Editor de Trabajo", h1_style))
-    story.append(Paragraph("Copilot no es un programa cerrado con ventana propia que se abra como Word o Excel: es un <b>motor inteligente (un copiloto invisible)</b> que necesita integrarse dentro de un entorno de trabajo. <b>Visual Studio Code (VS Code) es el 'vehículo' oficial de Microsoft donde reside Copilot</b>, permitiendo consultar los documentos del proyecto, abrir el panel lateral de conversación y modificar archivos en tiempo real. Además, <b>Google Antigravity IDE está construido exactamente sobre el mismo motor de código abierto de Microsoft VS Code (Code-OSS)</b>: comparten los mismos atajos, el árbol de archivos lateral y la arquitectura de <code>settings.json</code>. Lo que aprendes en uno funciona directamente en el otro.", body_style))
+    story.append(Paragraph("Copilot no es un programa cerrado con ventana propia que se abra como Word o Excel: es un <b>motor inteligente (un copiloto invisible)</b> que necesita integrarse dentro de un entorno de trabajo. <b>Visual Studio Code (VS Code) es el 'vehículo' oficial de Microsoft donde reside Copilot</b>, permitiendo consultar los documentos del proyecto, abrir el panel lateral de conversación y modificar archivos en tiempo real. Además, <b>Google Antigravity IDE está construido exactamente sobre el mismo motor de código abierto de Microsoft VS Code (Code-OSS)</b>: comparten los mismos atajos, el árbol de archivos lateral y la arquitectura de <code>settings.json</code>. Lo que aprendes en uno funciona directamente en el otro. <i>(Nota: no confundir con <b>Microsoft Copilot Notebook</b> en la web <code>copilot.microsoft.com</code>, un bloc dividido de hasta 18.000 caracteres para redactar y exportar a Word/Outlook sin acceso a carpetas locales, scripts ni GitLab, bajo licencia Microsoft 365 Copilot).</i>", body_style))
     story.append(Spacer(1, 2.5))
 
     story.append(Paragraph("0.2 Ajustes Globales vs. Locales: La Garantía de que tu Puesto de Trabajo NO se Desconfigura", h1_style))
