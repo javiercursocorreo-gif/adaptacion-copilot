@@ -722,14 +722,14 @@ def generar_html():
     </table>
 
     <h2 id="f4-4">4.4 Capacidades Exclusivas de Antigravity no Disponibles en Copilot</h2>
-    <p>Para ofrecer total transparencia sobre el alcance real de cada plataforma, estas son las funcionalidades avanzadas disponibles hoy en <strong>Google Antigravity</strong> que <strong>no pueden replicarse igual en Copilot (VS Code)</strong>:</p>
+    <p>Para ofrecer total transparencia sobre el alcance real de cada plataforma, estas son las funcionalidades avanzadas disponibles hoy en <strong>Google Antigravity 2.0</strong> que <strong>no pueden replicarse igual en Copilot (VS Code)</strong>:</p>
     <ul>
-        <li><strong>Enjambres Multi-Agente Paralelos (<code>/swarm</code>):</strong> Antigravity coordina equipos de especialistas trabajando en paralelo sobre copias aisladas y un tablón común; Copilot opera mediante un <strong>único agente asistente</strong> sobre la carpeta abierta.</li>
+        <li><strong>Ecosistema de 5 Componentes y Sandbox Nativo (<code>seatbelt</code> / <code>bubblewrap</code> / <code>gVisor</code>):</strong> Antigravity incluye CLI dedicada (<code>agy</code>), SDK Python y aislamiento de terminal a nivel de sistema operativo (con modo de solo lectura <code>--mode plan</code>); Copilot depende de las restricciones estándar de VS Code.</li>
+        <li><strong>Orquestación Híbrida Carbon + Hydrogen y Enjambres (<code>/swarm</code>):</strong> Alternancia automática entre modelo planificador y ejecutor (−24% de cuota y +19% de velocidad) y equipos paralelos en copias aisladas; Copilot opera mediante un <strong>único agente asistente</strong> secuencial.</li>
+        <li><strong>Divulgación Progresiva Nativa en <code>.agents/skills/</code>:</strong> Carga bajo demanda indexando solo metadatos YAML (<code>description: "Use when..."</code>) para evitar el impuesto de ventana de contexto (en Copilot se invocan manualmente vía <code>.github/prompts/*.prompt.md</code> con <code>/</code>).</li>
         <li><strong>Navegador Autónomo y Comentarios Visuales (<em>Pin &amp; Comment</em>):</strong> Copilot no abre un navegador propio para probar aplicaciones en vivo ni permite señalar elementos visuales en pantalla para corregirlos.</li>
         <li><strong>Agentes Remotos en la Nube y Modo Voz en Paralelo:</strong> Copilot ejecuta localmente en tu ordenador (no dispone de agentes en la nube trabajando con el portátil cerrado ni dictado paralelo mientras edita).</li>
-        <li><strong>Integración Nativa con Google Workspace y Modo «Tarea»:</strong> La conexión directa con Gmail/Docs/Sheets/Calendar y el volcado automático de PDFs a Calendar son exclusivos del ecosistema Google.</li>
-        <li><strong>Niveles de Pensamiento Ajustables, <code>/btw</code> y <code>Cmd+L</code>:</strong> La regulación manual de profundidad (<em>Low/Medium/High/Extra High</em>), el Plan B con API Key de AI Studio y las consultas laterales <code>/btw</code> son propios del motor Antigravity.</li>
-        <li><strong>Orquestador Multi-Modelo, <code>/grill-me</code>, <em>Zero-Idle Dispatcher</em> y Modo <em>Knowledge Work</em>:</strong> La separación nativa entre modelo planificador y ejecutor (<em>Orchestrator</em>), la entrevista previa <code>/grill-me</code>, los despertadores sin consumo de tokens y la vista simplificada <em>Knowledge Work</em> pertenecen a Antigravity 2.0.</li>
+        <li><strong>Integración Nativa con Google Workspace, <code>/btw</code>, <code>Cmd+L</code>, <code>/grill-me</code> y <em>Zero-Idle Dispatcher</em>:</strong> La conexión directa con Gmail/Docs/Calendar, las consultas laterales, la entrevista previa guiada y la vista <em>Knowledge Work</em> pertenecen a Antigravity 2.0.</li>
     </ul>
 
     <h2 id="f4-5">4.5 Tabla Comparativa de Protocolos de Gobernanza: Antigravity vs. Copilot (VS Code)</h2>
@@ -1302,7 +1302,7 @@ def compilar_pdf_reportlab():
 
     # 4.4 CAPACIDADES EXCLUSIVAS DE ANTIGRAVITY NO DISPONIBLES EN COPILOT
     story.append(Paragraph("4.4 Capacidades Exclusivas de Antigravity no Disponibles en Copilot", h1_style))
-    story.append(Paragraph("Con total transparencia sobre el alcance de cada entorno, estas capacidades actuales de <b>Antigravity</b> no están disponibles en <b>Copilot (VS Code)</b>: <b>1) Enjambres (<code>/swarm</code>)</b> en copias aisladas; <b>2) Navegador autónomo (<i>Pin &amp; Comment</i>)</b>; <b>3) Agentes Remotos</b> y <b>Modo Voz paralelo</b>; <b>4) Google Workspace / <i>Tarea</i></b>; <b>5) Pensamiento ajustable, <code>/btw</code>, <code>Cmd+L</code> y Plan B API Key</b>; y <b>6) Orquestador multi-modelo, <code>/grill-me</code>, <i>Zero-Idle Dispatcher</i> y modo <i>Knowledge Work</i></b>.", body_style))
+    story.append(Paragraph("Con total transparencia sobre el alcance de cada entorno, estas capacidades actuales de <b>Antigravity 2.0</b> no están disponibles en <b>Copilot (VS Code)</b>: <b>1) 5 componentes (CLI <code>agy</code> / SDK) y Sandbox nativo</b> (<code>seatbelt</code>/<code>bubblewrap</code>/<code>gVisor</code>); <b>2) Orquestador Híbrido Carbon+Hydrogen (−24% cuota / +19% velocidad) y Enjambres (<code>/swarm</code>)</b>; <b>3) Divulgación Progresiva nativa en <code>.agents/skills/</code></b> (carga YAML bajo demanda frente a <code>/</code> en Copilot); <b>4) Navegador autónomo (<i>Pin &amp; Comment</i>), Agentes Remotos y Modo Voz</b>; y <b>5) Google Workspace, <code>/btw</code>, <code>Cmd+L</code>, <code>/grill-me</code> y <i>Zero-Idle Dispatcher</i></b>.", body_style))
     story.append(Spacer(1, 5))
 
     # 4.5 TABLA COMPARATIVA DE PROTOCOLOS DE GOBERNANZA: ANTIGRAVITY VS COPILOT
